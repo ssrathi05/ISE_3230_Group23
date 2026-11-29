@@ -1,0 +1,10 @@
+warehouse,store,distance_miles,transportation_cost,fixed_delivery_cost,route_capacity
+DC1,A,17.6,0.088,75,500
+DC1,B,24.8,0.124,75,500
+DC1,C,31.0,0.155,75,500
+DC2,A,23.0,0.115,75,500
+DC2,B,18.5,0.0925,75,500
+DC2,C,7.3,0.0365,75,500
+DC3,A,13.9,0.0695,75,500
+DC3,B,3.2,0.016,75,500
+DC3,C,13.7,0.0685,75,500

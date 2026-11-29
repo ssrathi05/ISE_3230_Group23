@@ -1,0 +1,4 @@
+scenario,strawberry_shelf_life,chicken_shelf_life,apple_shelf_life,total_cost,waste,shortage,service_level
+Baseline,3,2,7,1865.6515,0.0,0.0,100.0
+Shorter Shelf Life,2,1,5,1963.7115,0.0,0.0,100.0
+Longer Shelf Life,4,3,8,1865.6515,0.0,0.0,100.0

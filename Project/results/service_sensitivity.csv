@@ -1,0 +1,5 @@
+minimum_service_level,total_cost,waste,shortage,deliveries,actual_service_level
+0.9,1865.6515,0.0,0.0,19.0,100.0
+0.95,1865.6515,0.0,0.0,19.0,100.0
+0.98,1865.6515,0.0,0.0,19.0,100.0
+1.0,1865.6515,0.0,0.0,19.0,100.0
